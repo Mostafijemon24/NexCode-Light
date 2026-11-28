@@ -1,0 +1,4 @@
+# Keep repository-only files out of "Download ZIP" archives so the download installs as a clean theme.
+/.github export-ignore
+/.gitattributes export-ignore
+/README.md export-ignore

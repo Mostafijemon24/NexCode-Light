@@ -1,0 +1,17 @@
+/*
+Theme Name: NexCode Light
+Theme URI: https://github.com/Mostafijemon24
+Author: NexCode
+Author URI: https://github.com/Mostafijemon24
+Description: NexCode Light is a featherweight, Elementor-first multipurpose theme. Build your header and footer with Elementor, pick from ten blog layouts, six sidebar arrangements, flexible title bars and a set of one-click starter sites. No jQuery on the front end, no icon fonts, conditional CSS and a tiny deferred script keep every page fast by default.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 7.1
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: nexcode-light
+Tags: one-column, two-columns, three-columns, left-sidebar, right-sidebar, grid-layout, custom-menu, custom-colors, custom-logo, editor-style, featured-images, footer-widgets, full-width-template, sticky-post, theme-options, threaded-comments, translation-ready, rtl-language-support, blog, e-commerce, portfolio
+*/
+
+/* The real styles live in assets/css/ and are loaded conditionally. This file only identifies the theme. */

@@ -1,0 +1,35 @@
+<wpml-config>
+	<custom-types>
+		<custom-type translate="1">nexcode_template</custom-type>
+	</custom-types>
+	<custom-fields>
+		<custom-field action="copy">_nexcode_template_type</custom-field>
+		<custom-field action="copy">_nexcode_sidebar_position</custom-field>
+		<custom-field action="copy">_nexcode_sidebar_style</custom-field>
+		<custom-field action="copy">_nexcode_content_layout</custom-field>
+		<custom-field action="copy">_nexcode_max_width</custom-field>
+		<custom-field action="copy">_nexcode_top_margin</custom-field>
+		<custom-field action="copy">_nexcode_titlebar</custom-field>
+		<custom-field action="copy">_nexcode_titlebar_preset</custom-field>
+		<custom-field action="copy">_nexcode_titlebar_bg_image</custom-field>
+		<custom-field action="copy">_nexcode_header_overlay</custom-field>
+		<custom-field action="translate">_nexcode_title</custom-field>
+		<custom-field action="translate">_nexcode_subtitle</custom-field>
+	</custom-fields>
+	<admin-texts>
+		<key name="theme_mods_nexcode-light">
+			<key name="topbar_message" />
+			<key name="topbar_message2" />
+			<key name="header_message" />
+			<key name="header_button_text" />
+			<key name="header_button_url" />
+			<key name="copyright" />
+			<key name="blog_readmore_text" />
+			<key name="breadcrumb_home" />
+			<key name="error_title" />
+			<key name="error_text" />
+			<key name="comments_reply_title" />
+			<key name="comments_notes" />
+		</key>
+	</admin-texts>
+</wpml-config>

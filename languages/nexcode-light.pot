@@ -1,0 +1,2646 @@
+# Copyright (C) NexCode
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: NexCode Light 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: nexcode-light\n"
+
+#: comments.php:20
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:37 core/template-tags.php:460
+msgid "Previous"
+msgstr ""
+
+#: comments.php:38 core/template-tags.php:461
+msgid "Next"
+msgstr ""
+
+#: comments.php:45
+msgid "Comments are closed."
+msgstr ""
+
+#: searchform.php:13
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:14
+msgid "Search…"
+msgstr ""
+
+#: searchform.php:15 core/template-header.php:186 core/template-header.php:202 core/elementor/widgets.php:305
+msgid "Search"
+msgstr ""
+
+#: content/options.php:23 core/classes/class-nexcode-metabox.php:31
+msgid "Theme default"
+msgstr ""
+
+#: content/options.php:24 core/classes/class-nexcode-metabox.php:32
+msgid "Show"
+msgstr ""
+
+#: content/options.php:25 core/classes/class-nexcode-metabox.php:32
+msgid "Hide"
+msgstr ""
+
+#: content/options.php:29
+msgid "No sidebar"
+msgstr ""
+
+#: content/options.php:30
+msgid "Right sidebar"
+msgstr ""
+
+#: content/options.php:31
+msgid "Left sidebar"
+msgstr ""
+
+#: content/options.php:32
+msgid "Two sidebars on the left"
+msgstr ""
+
+#: content/options.php:33
+msgid "Two sidebars on the right"
+msgstr ""
+
+#: content/options.php:34
+msgid "One sidebar on each side"
+msgstr ""
+
+#: content/options.php:38 content/options.php:367 content/options.php:500 core/elementor/widgets.php:513
+msgid "Plain"
+msgstr ""
+
+#: content/options.php:39
+msgid "Divider line"
+msgstr ""
+
+#: content/options.php:40
+msgid "Boxed widgets"
+msgstr ""
+
+#: content/options.php:44
+msgid "Classic – large image on top"
+msgstr ""
+
+#: content/options.php:45
+msgid "List – image left"
+msgstr ""
+
+#: content/options.php:46
+msgid "List – image right"
+msgstr ""
+
+#: content/options.php:47
+msgid "List – alternating sides"
+msgstr ""
+
+#: content/options.php:48
+msgid "Minimal – text only"
+msgstr ""
+
+#: content/options.php:49 core/setup.php:93
+msgid "Grid"
+msgstr ""
+
+#: content/options.php:50 core/setup.php:94
+msgid "Masonry"
+msgstr ""
+
+#: content/options.php:51 core/setup.php:95
+msgid "Timeline"
+msgstr ""
+
+#: content/options.php:52
+msgid "Land – wide cover cards"
+msgstr ""
+
+#: content/options.php:53
+msgid "Tiles – mosaic"
+msgstr ""
+
+#: content/options.php:57
+msgid "Site width"
+msgstr ""
+
+#: content/options.php:63 content/options.php:133 content/options.php:413 content/options.php:572
+msgid "Full width"
+msgstr ""
+
+#: content/options.php:66
+msgid "Cover"
+msgstr ""
+
+#: content/options.php:66
+msgid "Contain"
+msgstr ""
+
+#: content/options.php:66
+msgid "Original size"
+msgstr ""
+
+#: content/options.php:67
+msgid "No repeat"
+msgstr ""
+
+#: content/options.php:67
+msgid "Tile"
+msgstr ""
+
+#: content/options.php:67
+msgid "Tile horizontally"
+msgstr ""
+
+#: content/options.php:67
+msgid "Tile vertically"
+msgstr ""
+
+#: content/options.php:68 content/options.php:428 content/options.php:501 content/options.php:535
+msgid "Center"
+msgstr ""
+
+#: content/options.php:68 content/options.php:618
+msgid "Top"
+msgstr ""
+
+#: content/options.php:68 content/options.php:618
+msgid "Bottom"
+msgstr ""
+
+#: content/options.php:68 content/options.php:428 content/options.php:457 content/options.php:501
+msgid "Left"
+msgstr ""
+
+#: content/options.php:68 content/options.php:457 content/options.php:501 content/options.php:617
+msgid "Right"
+msgstr ""
+
+#: content/options.php:71
+msgid "General"
+msgstr ""
+
+#: content/options.php:72
+msgid "Appearance"
+msgstr ""
+
+#: content/options.php:73 content/options.php:391 core/admin/class-nexcode-admin.php:144 core/starter/class-nexcode-starter.php:888
+msgid "Header"
+msgstr ""
+
+#: content/options.php:74 core/template-tags.php:266 core/admin/class-nexcode-admin.php:145 core/classes/class-nexcode-breadcrumb.php:46
+msgid "Blog"
+msgstr ""
+
+#: content/options.php:75 templates/parts/content-page.php:24 templates/parts/content-single.php:63
+msgid "Page"
+msgstr ""
+
+#: content/options.php:76 content/options.php:650 core/template-footer.php:134 core/admin/class-nexcode-admin.php:147
+msgid "Footer"
+msgstr ""
+
+#: content/options.php:77
+msgid "Extras"
+msgstr ""
+
+#: content/options.php:82
+msgid "Site Layout"
+msgstr ""
+
+#: content/options.php:83 core/elementor/widgets.php:538
+msgid "Typography"
+msgstr ""
+
+#: content/options.php:84 core/elementor/widgets.php:65 core/elementor/widgets.php:70
+msgid "Logo"
+msgstr ""
+
+#: content/options.php:85
+msgid "Preloader & Page Transition"
+msgstr ""
+
+#: content/options.php:87
+msgid "Global Colors"
+msgstr ""
+
+#: content/options.php:88
+msgid "Site Background"
+msgstr ""
+
+#: content/options.php:89
+msgid "Site Frame"
+msgstr ""
+
+#: content/options.php:90
+msgid "Buttons & Forms"
+msgstr ""
+
+#: content/options.php:91
+msgid "Sidebars & Widgets"
+msgstr ""
+
+#: content/options.php:92
+msgid "Pagination"
+msgstr ""
+
+#: content/options.php:94
+msgid "Header Builder"
+msgstr ""
+
+#: content/options.php:95
+msgid "Header Layout"
+msgstr ""
+
+#: content/options.php:96
+msgid "Sticky & Overlay"
+msgstr ""
+
+#: content/options.php:97 content/options.php:451 core/template-header.php:148 core/admin/class-nexcode-admin.php:172
+msgid "Menu"
+msgstr ""
+
+#: content/options.php:98
+msgid "Mobile Menu"
+msgstr ""
+
+#: content/options.php:99
+msgid "Top Bar"
+msgstr ""
+
+#: content/options.php:100
+msgid "Social Profiles"
+msgstr ""
+
+#: content/options.php:102
+msgid "Blog Page"
+msgstr ""
+
+#: content/options.php:103
+msgid "Category, Tag & Author"
+msgstr ""
+
+#: content/options.php:104
+msgid "Single Post"
+msgstr ""
+
+#: content/options.php:105
+msgid "Blog Title Bar"
+msgstr ""
+
+#: content/options.php:106
+msgid "Single Post Title Bar"
+msgstr ""
+
+#: content/options.php:107 core/elementor/widgets.php:532
+msgid "Comments"
+msgstr ""
+
+#: content/options.php:109
+msgid "Page Layout"
+msgstr ""
+
+#: content/options.php:110
+msgid "Page Title Bar"
+msgstr ""
+
+#: content/options.php:111
+msgid "404 Page"
+msgstr ""
+
+#: content/options.php:113
+msgid "Footer Builder"
+msgstr ""
+
+#: content/options.php:114
+msgid "Footer Widgets"
+msgstr ""
+
+#: content/options.php:115
+msgid "Bottom Bar"
+msgstr ""
+
+#: content/options.php:117
+msgid "Go to Top Button"
+msgstr ""
+
+#: content/options.php:118
+msgid "Breadcrumbs"
+msgstr ""
+
+#: content/options.php:119 core/admin/class-nexcode-admin.php:148
+msgid "Performance"
+msgstr ""
+
+#: content/options.php:131
+msgid "Website layout"
+msgstr ""
+
+#: content/options.php:133 content/options.php:379 content/options.php:413 content/options.php:500
+msgid "Boxed"
+msgstr ""
+
+#: content/options.php:138
+msgid "Content width (px)"
+msgstr ""
+
+#: content/options.php:139
+msgid "Maximum width of the content container."
+msgstr ""
+
+#: content/options.php:149
+msgid "Boxed layout width (px)"
+msgstr ""
+
+#: content/options.php:158
+msgid "Use this width for Elementor containers"
+msgstr ""
+
+#: content/options.php:159
+msgid "Keeps Elementor boxed containers aligned with the theme container."
+msgstr ""
+
+#: content/options.php:165
+msgid "Space above and below content (px)"
+msgstr ""
+
+#: content/options.php:175
+msgid "Body"
+msgstr ""
+
+#: content/options.php:182
+msgid "All headings"
+msgstr ""
+
+#: content/options.php:192
+msgid "Heading %d"
+msgstr ""
+
+#: content/options.php:201
+msgid "Logo width (px)"
+msgstr ""
+
+#: content/options.php:202
+msgid "Upload the logo in Site Identity. Leave empty for the natural size."
+msgstr ""
+
+#: content/options.php:211
+msgid "Logo max height (px)"
+msgstr ""
+
+#: content/options.php:220
+msgid "Alternate logo"
+msgstr ""
+
+#: content/options.php:221
+msgid "Used on overlay (transparent) headers with light text."
+msgstr ""
+
+#: content/options.php:227
+msgid "Show site title when no logo is set"
+msgstr ""
+
+#: content/options.php:233
+msgid "Show tagline next to the title"
+msgstr ""
+
+#: content/options.php:240
+msgid "Enable page preloader"
+msgstr ""
+
+#: content/options.php:246
+msgid "Preloader style"
+msgstr ""
+
+#: content/options.php:248
+msgid "Spinner"
+msgstr ""
+
+#: content/options.php:248
+msgid "Progress bar"
+msgstr ""
+
+#: content/options.php:248
+msgid "Dots"
+msgstr ""
+
+#: content/options.php:248
+msgid "Pulsing logo"
+msgstr ""
+
+#: content/options.php:254
+msgid "Preloader color"
+msgstr ""
+
+#: content/options.php:262
+msgid "Preloader background"
+msgstr ""
+
+#: content/options.php:270
+msgid "Page transition"
+msgstr ""
+
+#: content/options.php:271
+msgid "A short CSS animation when a page opens. Uses native view transitions where the browser supports them."
+msgstr ""
+
+#: content/options.php:273 content/options.php:418 content/options.php:449 content/options.php:514
+msgid "None"
+msgstr ""
+
+#: content/options.php:273 content/options.php:449
+msgid "Fade"
+msgstr ""
+
+#: content/options.php:273 content/options.php:449
+msgid "Slide up"
+msgstr ""
+
+#: content/options.php:281 core/template-header.php:128 core/elementor/widgets.php:265
+msgid "Primary"
+msgstr ""
+
+#: content/options.php:282
+msgid "Primary – hover"
+msgstr ""
+
+#: content/options.php:283
+msgid "Secondary"
+msgstr ""
+
+#: content/options.php:284
+msgid "Headings"
+msgstr ""
+
+#: content/options.php:285
+msgid "Body text"
+msgstr ""
+
+#: content/options.php:286
+msgid "Muted text"
+msgstr ""
+
+#: content/options.php:287
+msgid "Links"
+msgstr ""
+
+#: content/options.php:288
+msgid "Links – hover"
+msgstr ""
+
+#: content/options.php:289
+msgid "Borders"
+msgstr ""
+
+#: content/options.php:290
+msgid "Content background"
+msgstr ""
+
+#: content/options.php:291
+msgid "Alternate background"
+msgstr ""
+
+#: content/options.php:306
+msgid "Push these colors to Elementor global colors"
+msgstr ""
+
+#: content/options.php:307
+msgid "On save, Primary, Secondary, Text and Accent in the Elementor site settings are updated to match."
+msgstr ""
+
+#: content/options.php:314 content/options.php:480 content/options.php:624 content/options.php:679
+msgid "Background color"
+msgstr ""
+
+#: content/options.php:315
+msgid "Visible around the content in the boxed layout."
+msgstr ""
+
+#: content/options.php:323 content/options.php:625 content/options.php:680 core/classes/class-nexcode-metabox.php:79
+msgid "Background image"
+msgstr ""
+
+#: content/options.php:326 content/options.php:627
+msgid "Background size"
+msgstr ""
+
+#: content/options.php:327
+msgid "Background repeat"
+msgstr ""
+
+#: content/options.php:328
+msgid "Background position"
+msgstr ""
+
+#: content/options.php:329
+msgid "Fixed background"
+msgstr ""
+
+#: content/options.php:333
+msgid "Mobile browser address bar color"
+msgstr ""
+
+#: content/options.php:337
+msgid "Enable site frame"
+msgstr ""
+
+#: content/options.php:337
+msgid "A fixed border around the browser window."
+msgstr ""
+
+#: content/options.php:338
+msgid "Frame color"
+msgstr ""
+
+#: content/options.php:339
+msgid "Frame thickness (px)"
+msgstr ""
+
+#: content/options.php:344
+msgid "Button style"
+msgstr ""
+
+#: content/options.php:346 content/options.php:355
+msgid "Filled"
+msgstr ""
+
+#: content/options.php:346
+msgid "Outline"
+msgstr ""
+
+#: content/options.php:348
+msgid "Button corner radius (px)"
+msgstr ""
+
+#: content/options.php:349
+msgid "Button text"
+msgstr ""
+
+#: content/options.php:353
+msgid "Form field style"
+msgstr ""
+
+#: content/options.php:355
+msgid "Outlined"
+msgstr ""
+
+#: content/options.php:355 content/options.php:367
+msgid "Underlined"
+msgstr ""
+
+#: content/options.php:357
+msgid "Field corner radius (px)"
+msgstr ""
+
+#: content/options.php:359
+msgid "Sidebar width (px)"
+msgstr ""
+
+#: content/options.php:360
+msgid "Gap between content and sidebar (px)"
+msgstr ""
+
+#: content/options.php:361
+msgid "Sticky sidebar"
+msgstr ""
+
+#: content/options.php:365
+msgid "Widget title style"
+msgstr ""
+
+#: content/options.php:367
+msgid "Accent bar"
+msgstr ""
+
+#: content/options.php:369
+msgid "Collapsible widgets"
+msgstr ""
+
+#: content/options.php:369
+msgid "Widget titles toggle their content."
+msgstr ""
+
+#: content/options.php:370
+msgid "Start expanded"
+msgstr ""
+
+#: content/options.php:371 content/options.php:688
+msgid "Widget title"
+msgstr ""
+
+#: content/options.php:372 content/options.php:689
+msgid "Widget text"
+msgstr ""
+
+#: content/options.php:377
+msgid "Pagination style"
+msgstr ""
+
+#: content/options.php:379 content/options.php:721
+msgid "Round"
+msgstr ""
+
+#: content/options.php:379 content/options.php:549 content/options.php:556 core/setup.php:92
+msgid "Minimal"
+msgstr ""
+
+#: content/options.php:381
+msgid "Pagination text"
+msgstr ""
+
+#: content/options.php:392
+msgid "Use the built in header, or pick a header you designed with Elementor (Appearance → NexCode Light → Header & Footer Builder)."
+msgstr ""
+
+#: content/options.php:399
+msgid "Header layout"
+msgstr ""
+
+#: content/options.php:402
+msgid "Logo left, menu right"
+msgstr ""
+
+#: content/options.php:403
+msgid "Logo left, burger menu right"
+msgstr ""
+
+#: content/options.php:404
+msgid "Logo right, menu left"
+msgstr ""
+
+#: content/options.php:405
+msgid "Logo right, burger menu left"
+msgstr ""
+
+#: content/options.php:406
+msgid "Logo centered on top, menu below"
+msgstr ""
+
+#: content/options.php:407
+msgid "Logo left on top, menu below"
+msgstr ""
+
+#: content/options.php:408
+msgid "Logo left, menu centered"
+msgstr ""
+
+#: content/options.php:409
+msgid "Logo left, message and burger right"
+msgstr ""
+
+#: content/options.php:410
+msgid "Vertical side header"
+msgstr ""
+
+#: content/options.php:413
+msgid "Header width"
+msgstr ""
+
+#: content/options.php:414
+msgid "Header height (px)"
+msgstr ""
+
+#: content/options.php:415
+msgid "Header background"
+msgstr ""
+
+#: content/options.php:416
+msgid "Header text and menu color"
+msgstr ""
+
+#: content/options.php:417
+msgid "Menu hover and active color"
+msgstr ""
+
+#: content/options.php:418
+msgid "Bottom edge"
+msgstr ""
+
+#: content/options.php:418
+msgid "Border"
+msgstr ""
+
+#: content/options.php:418
+msgid "Shadow"
+msgstr ""
+
+#: content/options.php:419
+msgid "Search button"
+msgstr ""
+
+#: content/options.php:420
+msgid "Search style"
+msgstr ""
+
+#: content/options.php:420 content/options.php:456 core/elementor/widgets.php:186
+msgid "Fullscreen overlay"
+msgstr ""
+
+#: content/options.php:420
+msgid "Dropdown field"
+msgstr ""
+
+#: content/options.php:421
+msgid "Social icons"
+msgstr ""
+
+#: content/options.php:422
+msgid "Cart icon (WooCommerce)"
+msgstr ""
+
+#: content/options.php:423
+msgid "My account icon (WooCommerce)"
+msgstr ""
+
+#: content/options.php:424
+msgid "Call to action button text"
+msgstr ""
+
+#: content/options.php:424
+msgid "Leave empty to hide the button."
+msgstr ""
+
+#: content/options.php:425
+msgid "Call to action button link"
+msgstr ""
+
+#: content/options.php:426
+msgid "Header message"
+msgstr ""
+
+#: content/options.php:426
+msgid "Shown by the \"message\" header layout. Basic HTML allowed."
+msgstr ""
+
+#: content/options.php:427
+msgid "Vertical header background"
+msgstr ""
+
+#: content/options.php:428
+msgid "Vertical header alignment"
+msgstr ""
+
+#: content/options.php:433
+msgid "Sticky header"
+msgstr ""
+
+#: content/options.php:434
+msgid "Also applies to headers built with Elementor."
+msgstr ""
+
+#: content/options.php:436 core/classes/class-nexcode-metabox.php:33
+msgid "Off"
+msgstr ""
+
+#: content/options.php:436
+msgid "Always visible"
+msgstr ""
+
+#: content/options.php:436
+msgid "Show when scrolling up"
+msgstr ""
+
+#: content/options.php:438
+msgid "Sticky header height (px)"
+msgstr ""
+
+#: content/options.php:439
+msgid "Sticky header background"
+msgstr ""
+
+#: content/options.php:440
+msgid "Shrink the logo when sticky"
+msgstr ""
+
+#: content/options.php:441 core/classes/class-nexcode-metabox.php:87
+msgid "Overlay header"
+msgstr ""
+
+#: content/options.php:441
+msgid "The header sits transparently on top of the page. Can be changed per page."
+msgstr ""
+
+#: content/options.php:442 core/classes/class-nexcode-metabox.php:88
+msgid "Overlay header text"
+msgstr ""
+
+#: content/options.php:442
+msgid "Light text (for dark backgrounds)"
+msgstr ""
+
+#: content/options.php:442
+msgid "Dark text (for light backgrounds)"
+msgstr ""
+
+#: content/options.php:444
+msgid "Menu item hover effect"
+msgstr ""
+
+#: content/options.php:444
+msgid "Color change"
+msgstr ""
+
+#: content/options.php:444 core/elementor/widgets.php:214
+msgid "Underline"
+msgstr ""
+
+#: content/options.php:444
+msgid "Pill background"
+msgstr ""
+
+#: content/options.php:445
+msgid "Space between menu items (px)"
+msgstr ""
+
+#: content/options.php:446
+msgid "Divider between menu items"
+msgstr ""
+
+#: content/options.php:447
+msgid "Submenu arrow"
+msgstr ""
+
+#: content/options.php:448 core/elementor/widgets.php:202
+msgid "Submenu skin"
+msgstr ""
+
+#: content/options.php:448
+msgid "Light with shadow"
+msgstr ""
+
+#: content/options.php:448
+msgid "Light with border"
+msgstr ""
+
+#: content/options.php:448 core/elementor/widgets.php:205 core/classes/class-nexcode-metabox.php:88
+msgid "Dark"
+msgstr ""
+
+#: content/options.php:448
+msgid "Accent top line"
+msgstr ""
+
+#: content/options.php:449
+msgid "Submenu animation"
+msgstr ""
+
+#: content/options.php:450
+msgid "Submenu width (px)"
+msgstr ""
+
+#: content/options.php:452
+msgid "Submenu"
+msgstr ""
+
+#: content/options.php:453
+msgid "Site title (text logo)"
+msgstr ""
+
+#: content/options.php:455
+msgid "Switch to the mobile menu below"
+msgstr ""
+
+#: content/options.php:456 core/elementor/widgets.php:183
+msgid "Mobile menu type"
+msgstr ""
+
+#: content/options.php:456
+msgid "Dropdown under the header"
+msgstr ""
+
+#: content/options.php:456 core/elementor/widgets.php:186
+msgid "Off-canvas panel"
+msgstr ""
+
+#: content/options.php:457 core/elementor/widgets.php:192
+msgid "Off-canvas side"
+msgstr ""
+
+#: content/options.php:458
+msgid "Burger button style"
+msgstr ""
+
+#: content/options.php:458
+msgid "Three lines"
+msgstr ""
+
+#: content/options.php:458
+msgid "Staggered lines"
+msgstr ""
+
+#: content/options.php:458
+msgid "Two lines"
+msgstr ""
+
+#: content/options.php:458
+msgid "Lines with \"Menu\" label"
+msgstr ""
+
+#: content/options.php:459
+msgid "Mobile menu background"
+msgstr ""
+
+#: content/options.php:460
+msgid "Mobile menu text color"
+msgstr ""
+
+#: content/options.php:461
+msgid "Social icons in the mobile menu"
+msgstr ""
+
+#: content/options.php:463
+msgid "Show top bar"
+msgstr ""
+
+#: content/options.php:467
+msgid "Top bar layout"
+msgstr ""
+
+#: content/options.php:470
+msgid "Message left, menu right"
+msgstr ""
+
+#: content/options.php:471
+msgid "Message left, social icons right"
+msgstr ""
+
+#: content/options.php:472
+msgid "Menu left, social icons right"
+msgstr ""
+
+#: content/options.php:473
+msgid "Message left, second message right"
+msgstr ""
+
+#: content/options.php:474
+msgid "Centered message"
+msgstr ""
+
+#: content/options.php:478
+msgid "Message"
+msgstr ""
+
+#: content/options.php:478 content/options.php:706
+msgid "Basic HTML allowed. Tokens: {year}, {site}."
+msgstr ""
+
+#: content/options.php:479
+msgid "Second message"
+msgstr ""
+
+#: content/options.php:481 content/options.php:681 content/options.php:710 core/elementor/widgets.php:222
+msgid "Text color"
+msgstr ""
+
+#: content/options.php:482 content/options.php:687
+msgid "Hide on phones"
+msgstr ""
+
+#: content/options.php:483
+msgid "Top bar text"
+msgstr ""
+
+#: content/options.php:488
+msgid "Open in a new tab"
+msgstr ""
+
+#: content/options.php:489
+msgid "Hide header socials on tablets"
+msgstr ""
+
+#: content/options.php:490
+msgid "Hide header socials on phones"
+msgstr ""
+
+#: content/options.php:496
+msgid "Blog template"
+msgstr ""
+
+#: content/options.php:497 core/elementor/widgets.php:510
+msgid "Columns"
+msgstr ""
+
+#: content/options.php:498 core/elementor/widgets.php:511
+msgid "Columns on tablets"
+msgstr ""
+
+#: content/options.php:499 core/elementor/widgets.php:512
+msgid "Columns on phones"
+msgstr ""
+
+#: content/options.php:500 core/elementor/widgets.php:513
+msgid "Card style"
+msgstr ""
+
+#: content/options.php:501
+msgid "Timeline alignment"
+msgstr ""
+
+#: content/options.php:502 content/options.php:524 content/options.php:529 content/options.php:568
+msgid "Sidebar position"
+msgstr ""
+
+#: content/options.php:503 content/options.php:525 content/options.php:530 content/options.php:569
+msgid "Sidebar style"
+msgstr ""
+
+#: content/options.php:504 content/options.php:532 content/options.php:571
+msgid "Custom max width"
+msgstr ""
+
+#: content/options.php:505 content/options.php:536
+msgid "Show featured image"
+msgstr ""
+
+#: content/options.php:506
+msgid "Image aspect ratio"
+msgstr ""
+
+#: content/options.php:506 core/elementor/widgets.php:514
+msgid "Original"
+msgstr ""
+
+#: content/options.php:507
+msgid "Exclude posts without a featured image"
+msgstr ""
+
+#: content/options.php:508 content/options.php:538
+msgid "Show post info"
+msgstr ""
+
+#: content/options.php:509
+msgid "Post info position"
+msgstr ""
+
+#: content/options.php:509
+msgid "Before the title"
+msgstr ""
+
+#: content/options.php:509
+msgid "After the title"
+msgstr ""
+
+#: content/options.php:510 content/options.php:539 core/elementor/widgets.php:532
+msgid "Date"
+msgstr ""
+
+#: content/options.php:511 content/options.php:540
+msgid "Author"
+msgstr ""
+
+#: content/options.php:512 content/options.php:541 core/elementor/widgets.php:524
+msgid "Categories"
+msgstr ""
+
+#: content/options.php:513 content/options.php:542
+msgid "Comment count"
+msgstr ""
+
+#: content/options.php:514
+msgid "Content on the listing"
+msgstr ""
+
+#: content/options.php:514 core/elementor/widgets.php:517 core/elementor/widgets.php:541
+msgid "Summary"
+msgstr ""
+
+#: content/options.php:514
+msgid "Full content"
+msgstr ""
+
+#: content/options.php:515 core/elementor/widgets.php:518
+msgid "Summary length (words)"
+msgstr ""
+
+#: content/options.php:516
+msgid "Card footer"
+msgstr ""
+
+#: content/options.php:516
+msgid "Read more link"
+msgstr ""
+
+#: content/options.php:516
+msgid "Author with avatar"
+msgstr ""
+
+#: content/options.php:516
+msgid "Nothing"
+msgstr ""
+
+#: content/options.php:517 core/elementor/widgets.php:519
+msgid "Read more text"
+msgstr ""
+
+#: content/options.php:517 core/elementor/widgets.php:519
+msgid "Read more"
+msgstr ""
+
+#: content/options.php:518 content/options.php:527
+msgid "Load more type"
+msgstr ""
+
+#: content/options.php:518 content/options.php:527
+msgid "Page numbers"
+msgstr ""
+
+#: content/options.php:518 content/options.php:527
+msgid "Older / Newer links"
+msgstr ""
+
+#: content/options.php:518 content/options.php:527
+msgid "Load more button"
+msgstr ""
+
+#: content/options.php:518 content/options.php:527
+msgid "Infinite scroll"
+msgstr ""
+
+#: content/options.php:519
+msgid "Post title on listings"
+msgstr ""
+
+#: content/options.php:520 core/elementor/widgets.php:516
+msgid "Post info"
+msgstr ""
+
+#: content/options.php:521
+msgid "Summary text"
+msgstr ""
+
+#: content/options.php:523
+msgid "Archive template"
+msgstr ""
+
+#: content/options.php:523 content/options.php:524 content/options.php:525 content/options.php:527
+msgid "Same as the blog page"
+msgstr ""
+
+#: content/options.php:526
+msgid "Show the archive description"
+msgstr ""
+
+#: content/options.php:531
+msgid "Content style"
+msgstr ""
+
+#: content/options.php:531
+msgid "Applies when there is no sidebar."
+msgstr ""
+
+#: content/options.php:531
+msgid "Narrow"
+msgstr ""
+
+#: content/options.php:531 content/options.php:616
+msgid "Medium"
+msgstr ""
+
+#: content/options.php:531
+msgid "Full container"
+msgstr ""
+
+#: content/options.php:533 content/options.php:570 core/classes/class-nexcode-metabox.php:63
+msgid "Content top margin"
+msgstr ""
+
+#: content/options.php:534
+msgid "Title position"
+msgstr ""
+
+#: content/options.php:534
+msgid "Above the content"
+msgstr ""
+
+#: content/options.php:534
+msgid "In the title bar only"
+msgstr ""
+
+#: content/options.php:535
+msgid "Title alignment"
+msgstr ""
+
+#: content/options.php:537
+msgid "Featured image position"
+msgstr ""
+
+#: content/options.php:537
+msgid "Above the title"
+msgstr ""
+
+#: content/options.php:537
+msgid "Below the title"
+msgstr ""
+
+#: content/options.php:543
+msgid "Reading time"
+msgstr ""
+
+#: content/options.php:544
+msgid "Show tags"
+msgstr ""
+
+#: content/options.php:545
+msgid "Show share buttons"
+msgstr ""
+
+#: content/options.php:545
+msgid "Plain links, no third party scripts."
+msgstr ""
+
+#: content/options.php:546
+msgid "Show author box"
+msgstr ""
+
+#: content/options.php:547
+msgid "Author biography"
+msgstr ""
+
+#: content/options.php:548
+msgid "Show next and previous posts"
+msgstr ""
+
+#: content/options.php:549
+msgid "Next / previous skin"
+msgstr ""
+
+#: content/options.php:549
+msgid "Thumbnail with title"
+msgstr ""
+
+#: content/options.php:549
+msgid "Boxed with background image"
+msgstr ""
+
+#: content/options.php:549
+msgid "Arrows only"
+msgstr ""
+
+#: content/options.php:550
+msgid "Show related posts"
+msgstr ""
+
+#: content/options.php:551 core/template-post.php:373
+msgid "Related posts"
+msgstr ""
+
+#: content/options.php:552
+msgid "Single post accent color"
+msgstr ""
+
+#: content/options.php:553
+msgid "Post title"
+msgstr ""
+
+#: content/options.php:554
+msgid "Post content"
+msgstr ""
+
+#: content/options.php:556
+msgid "Comment form skin"
+msgstr ""
+
+#: content/options.php:556 core/setup.php:88
+msgid "Classic"
+msgstr ""
+
+#: content/options.php:557
+msgid "Fields to display"
+msgstr ""
+
+#: content/options.php:557
+msgid "Name, email and website"
+msgstr ""
+
+#: content/options.php:557
+msgid "Name and email"
+msgstr ""
+
+#: content/options.php:558
+msgid "Show field labels"
+msgstr ""
+
+#: content/options.php:558
+msgid "When off, placeholders are used instead."
+msgstr ""
+
+#: content/options.php:559
+msgid "Reply title"
+msgstr ""
+
+#: content/options.php:560
+msgid "Comment form notes"
+msgstr ""
+
+#: content/options.php:561
+msgid "Cookie consent checkbox"
+msgstr ""
+
+#: content/options.php:562
+msgid "Avatar size (px)"
+msgstr ""
+
+#: content/options.php:572 core/classes/class-nexcode-metabox.php:61
+msgid "Content layout"
+msgstr ""
+
+#: content/options.php:573
+msgid "Elementor pages: full width, no title bar"
+msgstr ""
+
+#: content/options.php:573
+msgid "Pages built with Elementor skip the theme container, sidebar and title bar unless a page says otherwise."
+msgstr ""
+
+#: content/options.php:577
+msgid "WooCommerce"
+msgstr ""
+
+#: content/options.php:578
+msgid "Shop sidebar position"
+msgstr ""
+
+#: content/options.php:579
+msgid "Shop sidebar style"
+msgstr ""
+
+#: content/options.php:580
+msgid "Shop max width"
+msgstr ""
+
+#: content/options.php:581
+msgid "Products per row"
+msgstr ""
+
+#: content/options.php:582
+msgid "Products per page"
+msgstr ""
+
+#: content/options.php:583
+msgid "Single product sidebar position"
+msgstr ""
+
+#: content/options.php:584
+msgid "Single product sidebar style"
+msgstr ""
+
+#: content/options.php:585
+msgid "Single product max width"
+msgstr ""
+
+#: content/options.php:586
+msgid "Show the title bar on shop pages"
+msgstr ""
+
+#: content/options.php:599
+msgid "Show title bar"
+msgstr ""
+
+#: content/options.php:603 core/classes/class-nexcode-metabox.php:72
+msgid "Layout preset"
+msgstr ""
+
+#: content/options.php:606
+msgid "Simple – title left, breadcrumb right"
+msgstr ""
+
+#: content/options.php:607
+msgid "Stacked – breadcrumb above the title"
+msgstr ""
+
+#: content/options.php:608
+msgid "Centered"
+msgstr ""
+
+#: content/options.php:609
+msgid "Banner with light overlay"
+msgstr ""
+
+#: content/options.php:610
+msgid "Banner with dark overlay"
+msgstr ""
+
+#: content/options.php:611
+msgid "Fullscreen hero"
+msgstr ""
+
+#: content/options.php:615
+msgid "Content width"
+msgstr ""
+
+#: content/options.php:616
+msgid "Section height"
+msgstr ""
+
+#: content/options.php:616 content/options.php:617 content/options.php:623
+msgid "From the preset"
+msgstr ""
+
+#: content/options.php:616
+msgid "Small"
+msgstr ""
+
+#: content/options.php:616
+msgid "Large"
+msgstr ""
+
+#: content/options.php:616
+msgid "Full screen"
+msgstr ""
+
+#: content/options.php:617 core/classes/class-nexcode-metabox.php:76
+msgid "Text align"
+msgstr ""
+
+#: content/options.php:618
+msgid "Vertical position"
+msgstr ""
+
+#: content/options.php:618
+msgid "Middle"
+msgstr ""
+
+#: content/options.php:619
+msgid "Show the title"
+msgstr ""
+
+#: content/options.php:620
+msgid "Boxed title"
+msgstr ""
+
+#: content/options.php:621
+msgid "Show breadcrumb"
+msgstr ""
+
+#: content/options.php:622
+msgid "Show post info (single posts)"
+msgstr ""
+
+#: content/options.php:623 core/classes/class-nexcode-metabox.php:77
+msgid "Color mode"
+msgstr ""
+
+#: content/options.php:623
+msgid "Dark text"
+msgstr ""
+
+#: content/options.php:623
+msgid "Light text"
+msgstr ""
+
+#: content/options.php:626
+msgid "Use the featured image as background"
+msgstr ""
+
+#: content/options.php:628
+msgid "Parallax background"
+msgstr ""
+
+#: content/options.php:629 core/classes/class-nexcode-metabox.php:80
+msgid "Overlay color"
+msgstr ""
+
+#: content/options.php:629
+msgid "Use a color with transparency, e.g. rgba(0,0,0,0.5)."
+msgstr ""
+
+#: content/options.php:630
+msgid "Background video (MP4 or WebM URL)"
+msgstr ""
+
+#: content/options.php:631
+msgid "Scroll down arrow"
+msgstr ""
+
+#: content/options.php:633
+msgid "Title bar title"
+msgstr ""
+
+#: content/options.php:634
+msgid "Title bar subtitle"
+msgstr ""
+
+#: content/options.php:635 core/elementor/widgets.php:451 core/elementor/widgets.php:459 core/classes/class-nexcode-breadcrumb.php:103
+msgid "Breadcrumb"
+msgstr ""
+
+#: content/options.php:637 core/elementor/widgets.php:414 core/elementor/widgets.php:427 core/elementor/widgets.php:532
+msgid "Title"
+msgstr ""
+
+#: content/options.php:637
+msgid "Page not found"
+msgstr ""
+
+#: content/options.php:638 core/elementor/widgets.php:373 core/elementor/widgets.php:382
+msgid "Text"
+msgstr ""
+
+#: content/options.php:638
+msgid "The page you are looking for was moved, renamed or never existed. Try a search, or head back home."
+msgstr ""
+
+#: content/options.php:639
+msgid "Show a search field"
+msgstr ""
+
+#: content/options.php:640
+msgid "Use a page as 404 content"
+msgstr ""
+
+#: content/options.php:640
+msgid "Design your own 404 with Elementor and select it here."
+msgstr ""
+
+#: content/options.php:651
+msgid "Use the built in footer, or pick a footer you designed with Elementor."
+msgstr ""
+
+#: content/options.php:654
+msgid "Reveal footer"
+msgstr ""
+
+#: content/options.php:654
+msgid "The footer stays fixed behind the page and is revealed while scrolling to the end."
+msgstr ""
+
+#: content/options.php:656
+msgid "Show the footer call-out bar"
+msgstr ""
+
+#: content/options.php:656
+msgid "A single full width widget area above the footer columns."
+msgstr ""
+
+#: content/options.php:657
+msgid "Call-out bar background"
+msgstr ""
+
+#: content/options.php:658
+msgid "Call-out bar text color"
+msgstr ""
+
+#: content/options.php:659
+msgid "Show footer widgets"
+msgstr ""
+
+#: content/options.php:663
+msgid "Columns layout"
+msgstr ""
+
+#: content/options.php:666
+msgid "1 column"
+msgstr ""
+
+#: content/options.php:667
+msgid "2 columns – 1/2 1/2"
+msgstr ""
+
+#: content/options.php:668
+msgid "2 columns – 2/3 1/3"
+msgstr ""
+
+#: content/options.php:669
+msgid "2 columns – 1/3 2/3"
+msgstr ""
+
+#: content/options.php:670
+msgid "3 columns"
+msgstr ""
+
+#: content/options.php:671
+msgid "3 columns – 1/2 1/4 1/4"
+msgstr ""
+
+#: content/options.php:672
+msgid "3 columns – 1/4 1/4 1/2"
+msgstr ""
+
+#: content/options.php:673
+msgid "4 columns"
+msgstr ""
+
+#: content/options.php:674
+msgid "4 columns – wide first"
+msgstr ""
+
+#: content/options.php:675
+msgid "5 columns"
+msgstr ""
+
+#: content/options.php:682
+msgid "Widget title color"
+msgstr ""
+
+#: content/options.php:683
+msgid "Link hover color"
+msgstr ""
+
+#: content/options.php:684
+msgid "Top border color"
+msgstr ""
+
+#: content/options.php:685
+msgid "Vertical padding (px)"
+msgstr ""
+
+#: content/options.php:686
+msgid "Hide on tablets"
+msgstr ""
+
+#: content/options.php:691
+msgid "Show bottom bar"
+msgstr ""
+
+#: content/options.php:695 core/elementor/widgets.php:159 core/elementor/widgets.php:508 core/elementor/widgets.php:509
+msgid "Layout"
+msgstr ""
+
+#: content/options.php:698
+msgid "Copyright left, menu right"
+msgstr ""
+
+#: content/options.php:699
+msgid "Copyright left, social icons right"
+msgstr ""
+
+#: content/options.php:700
+msgid "Logo and copyright left, menu right"
+msgstr ""
+
+#: content/options.php:701
+msgid "Centered – menu, socials, copyright"
+msgstr ""
+
+#: content/options.php:702
+msgid "Menu left, copyright right"
+msgstr ""
+
+#: content/options.php:706
+msgid "Copyright text"
+msgstr ""
+
+#: content/options.php:706 core/starter/class-nexcode-starter.php:735
+msgid "All rights reserved."
+msgstr ""
+
+#: content/options.php:707
+msgid "Show the privacy policy link"
+msgstr ""
+
+#: content/options.php:708
+msgid "Show theme attribution"
+msgstr ""
+
+#: content/options.php:711
+msgid "Top separator color"
+msgstr ""
+
+#: content/options.php:712
+msgid "Top separator thickness (px)"
+msgstr ""
+
+#: content/options.php:713
+msgid "Bottom bar text"
+msgstr ""
+
+#: content/options.php:719
+msgid "Show the go to top button"
+msgstr ""
+
+#: content/options.php:720
+msgid "Position"
+msgstr ""
+
+#: content/options.php:721
+msgid "Shape"
+msgstr ""
+
+#: content/options.php:721
+msgid "Square"
+msgstr ""
+
+#: content/options.php:723
+msgid "Separator"
+msgstr ""
+
+#: content/options.php:724
+msgid "Home label"
+msgstr ""
+
+#: content/options.php:724
+msgid "Home"
+msgstr ""
+
+#: content/options.php:725
+msgid "Maximum title length (characters)"
+msgstr ""
+
+#: content/options.php:727
+msgid "Remove the WordPress emoji script"
+msgstr ""
+
+#: content/options.php:728
+msgid "Remove the oEmbed host script"
+msgstr ""
+
+#: content/options.php:729
+msgid "Skip block editor CSS on Elementor pages"
+msgstr ""
+
+#: content/options.php:729
+msgid "Pages built with Elementor do not need the block library and global styles."
+msgstr ""
+
+#: content/options.php:730
+msgid "Load block styles only for blocks in use"
+msgstr ""
+
+#: content/options.php:730
+msgid "Instead of the full block library stylesheet, WordPress prints just the CSS of the blocks on the page."
+msgstr ""
+
+#: content/options.php:731
+msgid "Tidy the document head"
+msgstr ""
+
+#: content/options.php:731
+msgid "Removes the generator tag, RSD, shortlink and Windows Live Writer links."
+msgstr ""
+
+#: content/options.php:732
+msgid "Google Fonts loading"
+msgstr ""
+
+#: content/options.php:732
+msgid "Swap (text visible immediately)"
+msgstr ""
+
+#: content/options.php:732
+msgid "Optional (no layout shift)"
+msgstr ""
+
+#: content/options.php:732
+msgid "Block"
+msgstr ""
+
+#: content/options.php:733
+msgid "Fade images in as they load"
+msgstr ""
+
+#: content/options.php:734
+msgid "Fade duration (ms)"
+msgstr ""
+
+#: templates/template-preview.php:25 templates/template-preview.php:38
+msgid "Page content"
+msgstr ""
+
+#: templates/parts/404.php:29
+msgid "Back to home"
+msgstr ""
+
+#: templates/parts/none.php:11
+msgid "Nothing found"
+msgstr ""
+
+#: templates/parts/none.php:13
+msgid "No results matched your search. Try different keywords."
+msgstr ""
+
+#: templates/parts/none.php:16
+msgid "Write your first post"
+msgstr ""
+
+#: templates/parts/none.php:18
+msgid "There is nothing to show here yet."
+msgstr ""
+
+#: core/assets.php:70
+msgid "Loading…"
+msgstr ""
+
+#: core/helpers.php:261 core/classes/class-nexcode-customizer.php:191 core/classes/class-nexcode-customizer.php:195
+msgid "Default"
+msgstr ""
+
+#: core/helpers.php:262
+msgid "System Sans"
+msgstr ""
+
+#: core/helpers.php:263
+msgid "System Serif"
+msgstr ""
+
+#: core/helpers.php:264
+msgid "System Mono"
+msgstr ""
+
+#: core/setup.php:27
+msgid "Header menu"
+msgstr ""
+
+#: core/setup.php:28
+msgid "Mobile menu (optional)"
+msgstr ""
+
+#: core/setup.php:29
+msgid "Top bar menu"
+msgstr ""
+
+#: core/setup.php:30
+msgid "Footer menu"
+msgstr ""
+
+#: core/setup.php:50
+msgid "Primary Sidebar"
+msgstr ""
+
+#: core/setup.php:50
+msgid "The main sidebar, shown everywhere a sidebar is enabled."
+msgstr ""
+
+#: core/setup.php:51
+msgid "Secondary Sidebar"
+msgstr ""
+
+#: core/setup.php:51
+msgid "The second sidebar in two-sidebar layouts."
+msgstr ""
+
+#: core/setup.php:52
+msgid "Blog Primary Sidebar"
+msgstr ""
+
+#: core/setup.php:52
+msgid "Replaces the primary sidebar on blog pages and posts when it has widgets."
+msgstr ""
+
+#: core/setup.php:53
+msgid "Blog Secondary Sidebar"
+msgstr ""
+
+#: core/setup.php:53
+msgid "Replaces the secondary sidebar on blog pages and posts when it has widgets."
+msgstr ""
+
+#: core/setup.php:54
+msgid "Footer Call-out Bar"
+msgstr ""
+
+#: core/setup.php:54
+msgid "Full width area above the footer columns."
+msgstr ""
+
+#: core/setup.php:57
+msgid "Shop Sidebar"
+msgstr ""
+
+#: core/setup.php:57
+msgid "Replaces the primary sidebar on shop pages when it has widgets."
+msgstr ""
+
+#: core/setup.php:61
+msgid "Footer Column %d"
+msgstr ""
+
+#: core/setup.php:61
+msgid "Footer widget column."
+msgstr ""
+
+#: core/setup.php:75
+msgid "NexCode Light – Blank canvas (no header or footer)"
+msgstr ""
+
+#: core/setup.php:76
+msgid "NexCode Light – Full width"
+msgstr ""
+
+#: core/setup.php:80
+msgid "Blog – %s"
+msgstr ""
+
+#: core/setup.php:89
+msgid "List, image left"
+msgstr ""
+
+#: core/setup.php:90
+msgid "List, image right"
+msgstr ""
+
+#: core/setup.php:91
+msgid "List, alternating"
+msgstr ""
+
+#: core/setup.php:96
+msgid "Land"
+msgstr ""
+
+#: core/setup.php:97
+msgid "Tiles"
+msgstr ""
+
+#: core/template-footer.php:118
+msgid "Built with %s"
+msgstr ""
+
+#: core/template-footer.php:178
+msgid "Back to top"
+msgstr ""
+
+#: core/template-header.php:150 core/elementor/widgets.php:271
+msgid "Open menu"
+msgstr ""
+
+#: core/template-header.php:203
+msgid "Close search"
+msgstr ""
+
+#: core/template-header.php:219 core/elementor/widgets.php:277
+msgid "Close menu"
+msgstr ""
+
+#: core/template-header.php:222 core/elementor/widgets.php:278
+msgid "Mobile"
+msgstr ""
+
+#: core/template-post.php:18
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/template-post.php:43
+msgid "No comments"
+msgstr ""
+
+#: core/template-post.php:43
+msgid "1 comment"
+msgstr ""
+
+#: core/template-post.php:43
+msgid "% comments"
+msgstr ""
+
+#: core/template-post.php:286 core/template-post.php:427
+msgid "Email"
+msgstr ""
+
+#: core/template-post.php:290
+msgid "Share"
+msgstr ""
+
+#: core/template-post.php:293
+msgid "Share on %s"
+msgstr ""
+
+#: core/template-post.php:296
+msgid "Copy link"
+msgstr ""
+
+#: core/template-post.php:308
+msgid "Written by"
+msgstr ""
+
+#: core/template-post.php:324
+msgid "Post navigation"
+msgstr ""
+
+#: core/template-post.php:331
+msgid "Previous post"
+msgstr ""
+
+#: core/template-post.php:331
+msgid "Next post"
+msgstr ""
+
+#: core/template-post.php:398 core/template-post.php:398
+msgid "Comment"
+msgstr ""
+
+#: core/template-post.php:426
+msgid "Name"
+msgstr ""
+
+#: core/template-post.php:432
+msgid "Website"
+msgstr ""
+
+#: core/template-tags.php:199
+msgid "Sidebar"
+msgstr ""
+
+#: core/template-tags.php:269
+msgid "Search results for “%s”"
+msgstr ""
+
+#: core/template-tags.php:401
+msgid "Scroll to content"
+msgstr ""
+
+#: core/template-tags.php:438
+msgid "Load more"
+msgstr ""
+
+#: core/template-tags.php:444 core/template-tags.php:465 core/elementor/widgets.php:487 core/elementor/widgets.php:523
+msgid "Posts"
+msgstr ""
+
+#: core/template-tags.php:446
+msgid "Newer posts"
+msgstr ""
+
+#: core/template-tags.php:449
+msgid "Older posts"
+msgstr ""
+
+#: core/template-tags.php:523
+msgid "Skip to content"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:24 core/admin/class-nexcode-admin.php:24 core/admin/class-nexcode-admin.php:105 core/compat/elementor.php:257
+msgid "NexCode Light"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:57
+msgid "Required for the header & footer builder and the starter sites."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:58
+msgid "Sell products. NexCode Light styles the shop, cart and checkout."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:59
+msgid "Simple contact forms for the starter site contact pages."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:72
+msgid "Activate"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:74
+msgid "Install"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:86
+msgid "NexCode Light is built around Elementor. Install it to unlock the header & footer builder and the starter sites."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:95
+msgid "Dashboard"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:96 core/admin/class-nexcode-admin.php:142
+msgid "Starter Sites"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:97
+msgid "Plugins"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:106
+msgid "A featherweight, Elementor-first theme. Everything below is optional: the theme is fast out of the box."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:107
+msgid "Open the Customizer"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:116
+msgid "Starter site imported. Your pages, header, footer and colors are ready."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:116
+msgid "View site"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:141 core/compat/elementor.php:25 core/compat/elementor.php:30 core/compat/elementor.php:31
+msgid "Header & Footer Builder"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:141
+msgid "Design your header and footer with Elementor, then activate them with one click."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:141
+msgid "Open the builder"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:142
+msgid "Import a complete site: pages, header, footer, colors and menu."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:142
+msgid "Browse starter sites"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:143
+msgid "Colors & Typography"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:143
+msgid "Global colors, fonts and the site layout."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:143 core/admin/class-nexcode-admin.php:144 core/admin/class-nexcode-admin.php:145 core/admin/class-nexcode-admin.php:146
+msgid "Customize"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:144
+msgid "Nine header layouts, sticky and overlay modes, top bar and mobile menu."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:145
+msgid "Ten listing layouts, single post options and comments."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:146
+msgid "Pages & Title Bar"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:146
+msgid "Sidebars, content width and six title bar presets."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:147
+msgid "Widget columns, bottom bar and reveal effect."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:148
+msgid "Fine tune what WordPress loads on each page."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:154
+msgid "Starter sites are built with Elementor. Install and activate it first."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:154
+msgid "Go to plugins"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:157
+msgid "Each starter site creates a Home, About, Services, Contact and Blog page, a header and a footer built with Elementor, a menu and a matching color palette. Images are neutral placeholders: replace them with your own. Importing never deletes your existing content."
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:169
+msgid "Pages"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:170
+msgid "Header & footer"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:171
+msgid "Colors & fonts"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:173
+msgid "Set as home page"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:183
+msgid "Import"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:193
+msgid "Recommended"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:195 core/compat/elementor.php:131
+msgid "Active"
+msgstr ""
+
+#: core/admin/class-nexcode-admin.php:207
+msgid "You are not allowed to import starter sites."
+msgstr ""
+
+#: core/starter/class-nexcode-starter.php:511
+msgid "Get started"
+msgstr ""
+
+#: core/starter/class-nexcode-starter.php:592
+msgid "Place your contact form here: drop a Shortcode widget in this box and paste the shortcode of Contact Form 7, WPForms or any other form plugin."
+msgstr ""
+
+#: core/starter/class-nexcode-starter.php:595
+msgid "Send us a message"
+msgstr ""
+
+#: core/starter/class-nexcode-starter.php:597
+msgid "Email us"
+msgstr ""
+
+#: core/starter/class-nexcode-starter.php:728
+msgid "Explore"
+msgstr ""
+
+#: core/starter/class-nexcode-starter.php:729
+msgid "Contact"
+msgstr ""
+
+#: core/starter/class-nexcode-starter.php:844
+msgid "Unknown starter site."
+msgstr ""
+
+#: core/starter/class-nexcode-starter.php:847
+msgid "Elementor must be installed and active to import a starter site."
+msgstr ""
+
+#: core/elementor/widgets.php:29
+msgid "Alignment"
+msgstr ""
+
+#: core/elementor/widgets.php:53
+msgid "Site Logo"
+msgstr ""
+
+#: core/elementor/widgets.php:74
+msgid "Site logo"
+msgstr ""
+
+#: core/elementor/widgets.php:75
+msgid "Custom image"
+msgstr ""
+
+#: core/elementor/widgets.php:82
+msgid "Image"
+msgstr ""
+
+#: core/elementor/widgets.php:90
+msgid "Width"
+msgstr ""
+
+#: core/elementor/widgets.php:101
+msgid "Text logo"
+msgstr ""
+
+#: core/elementor/widgets.php:102 core/elementor/widgets.php:214 core/elementor/widgets.php:383 core/elementor/widgets.php:428
+msgid "Color"
+msgstr ""
+
+#: core/elementor/widgets.php:136
+msgid "Nav Menu"
+msgstr ""
+
+#: core/elementor/widgets.php:148
+msgid "Header menu location"
+msgstr ""
+
+#: core/elementor/widgets.php:162
+msgid "Horizontal"
+msgstr ""
+
+#: core/elementor/widgets.php:162
+msgid "Vertical"
+msgstr ""
+
+#: core/elementor/widgets.php:169
+msgid "Collapse to burger"
+msgstr ""
+
+#: core/elementor/widgets.php:173
+msgid "Never"
+msgstr ""
+
+#: core/elementor/widgets.php:174
+msgid "On phones"
+msgstr ""
+
+#: core/elementor/widgets.php:175
+msgid "On tablets and phones"
+msgstr ""
+
+#: core/elementor/widgets.php:176
+msgid "Always"
+msgstr ""
+
+#: core/elementor/widgets.php:205 core/classes/class-nexcode-metabox.php:88
+msgid "Light"
+msgstr ""
+
+#: core/elementor/widgets.php:205
+msgid "Bordered"
+msgstr ""
+
+#: core/elementor/widgets.php:205
+msgid "Accent line"
+msgstr ""
+
+#: core/elementor/widgets.php:211
+msgid "Hover effect"
+msgstr ""
+
+#: core/elementor/widgets.php:214
+msgid "Pill"
+msgstr ""
+
+#: core/elementor/widgets.php:223
+msgid "Hover / active color"
+msgstr ""
+
+#: core/elementor/widgets.php:227
+msgid "Space between items"
+msgstr ""
+
+#: core/elementor/widgets.php:233
+msgid "Burger color"
+msgstr ""
+
+#: core/elementor/widgets.php:297
+msgid "Site Search"
+msgstr ""
+
+#: core/elementor/widgets.php:309 core/classes/class-nexcode-metabox.php:95
+msgid "Style"
+msgstr ""
+
+#: core/elementor/widgets.php:313
+msgid "Icon – fullscreen overlay"
+msgstr ""
+
+#: core/elementor/widgets.php:314
+msgid "Inline search field"
+msgstr ""
+
+#: core/elementor/widgets.php:319 core/elementor/widgets.php:605
+msgid "Icon color"
+msgstr ""
+
+#: core/elementor/widgets.php:323
+msgid "Icon size"
+msgstr ""
+
+#: core/elementor/widgets.php:361 core/elementor/widgets.php:369
+msgid "Copyright"
+msgstr ""
+
+#: core/elementor/widgets.php:376
+msgid "Tokens: {year}, {site}, {tagline}. The year updates by itself."
+msgstr ""
+
+#: core/elementor/widgets.php:384 core/elementor/widgets.php:462
+msgid "Link color"
+msgstr ""
+
+#: core/elementor/widgets.php:406
+msgid "Page Title"
+msgstr ""
+
+#: core/elementor/widgets.php:418
+msgid "HTML tag"
+msgstr ""
+
+#: core/elementor/widgets.php:470
+msgid "Current page"
+msgstr ""
+
+#: core/elementor/widgets.php:514
+msgid "Image ratio"
+msgstr ""
+
+#: core/elementor/widgets.php:515
+msgid "Featured image"
+msgstr ""
+
+#: core/elementor/widgets.php:522
+msgid "Query"
+msgstr ""
+
+#: core/elementor/widgets.php:525
+msgid "Offset"
+msgstr ""
+
+#: core/elementor/widgets.php:529
+msgid "Order by"
+msgstr ""
+
+#: core/elementor/widgets.php:532
+msgid "Last modified"
+msgstr ""
+
+#: core/elementor/widgets.php:532
+msgid "Random"
+msgstr ""
+
+#: core/elementor/widgets.php:535
+msgid "Order"
+msgstr ""
+
+#: core/elementor/widgets.php:535
+msgid "Descending"
+msgstr ""
+
+#: core/elementor/widgets.php:535
+msgid "Ascending"
+msgstr ""
+
+#: core/elementor/widgets.php:539
+msgid "Title color"
+msgstr ""
+
+#: core/elementor/widgets.php:595
+msgid "Cart Icon"
+msgstr ""
+
+#: core/elementor/widgets.php:603 core/compat/woocommerce.php:66
+msgid "Cart"
+msgstr ""
+
+#: core/compat/elementor.php:26
+msgid "NexCode Light Template"
+msgstr ""
+
+#: core/compat/elementor.php:27
+msgid "Add New"
+msgstr ""
+
+#: core/compat/elementor.php:28
+msgid "Add New Template"
+msgstr ""
+
+#: core/compat/elementor.php:29
+msgid "Edit Template"
+msgstr ""
+
+#: core/compat/elementor.php:32
+msgid "No templates yet. Add a header or a footer and design it with Elementor."
+msgstr ""
+
+#: core/compat/elementor.php:76
+msgid "Template type"
+msgstr ""
+
+#: core/compat/elementor.php:89
+msgid "Reusable block"
+msgstr ""
+
+#: core/compat/elementor.php:96
+msgid "Save, then click \"Edit with Elementor\". Activate the template in Customize → Header / Footer, or with the \"Use as site header\" link in the list."
+msgstr ""
+
+#: core/compat/elementor.php:116
+msgid "Type"
+msgstr ""
+
+#: core/compat/elementor.php:149
+msgid "Stop using"
+msgstr ""
+
+#: core/compat/elementor.php:151
+msgid "Use as site header"
+msgstr ""
+
+#: core/compat/elementor.php:151
+msgid "Use as site footer"
+msgstr ""
+
+#: core/compat/elementor.php:164
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: core/compat/woocommerce.php:81
+msgid "My account"
+msgstr ""
+
+#: core/classes/class-nexcode-breadcrumb.php:32
+msgid "Shop"
+msgstr ""
+
+#: core/classes/class-nexcode-breadcrumb.php:75
+msgid "Search: %s"
+msgstr ""
+
+#: core/classes/class-nexcode-breadcrumb.php:79
+msgid "Not found"
+msgstr ""
+
+#: core/classes/class-nexcode-customizer.php:147 core/classes/class-nexcode-metabox.php:49
+msgid "Built in (theme options)"
+msgstr ""
+
+#: core/classes/class-nexcode-customizer.php:190
+msgid "Font family"
+msgstr ""
+
+#: core/classes/class-nexcode-customizer.php:191
+msgid "Weight"
+msgstr ""
+
+#: core/classes/class-nexcode-customizer.php:192
+msgid "Size (px)"
+msgstr ""
+
+#: core/classes/class-nexcode-customizer.php:193
+msgid "Line height"
+msgstr ""
+
+#: core/classes/class-nexcode-customizer.php:194
+msgid "Letter spacing (px)"
+msgstr ""
+
+#: core/classes/class-nexcode-customizer.php:195
+msgid "Transform"
+msgstr ""
+
+#: core/classes/class-nexcode-customizer.php:195
+msgid "Uppercase"
+msgstr ""
+
+#: core/classes/class-nexcode-customizer.php:195
+msgid "Capitalize"
+msgstr ""
+
+#: core/classes/class-nexcode-customizer.php:195
+msgid "Lowercase"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:33
+msgid "On"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:50
+msgid "Hidden on this page"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:60
+msgid "Widget area"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:62
+msgid "Max width"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:64
+msgid "Hide the title in the content"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:65
+msgid "Hide the featured image on the single view"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:69
+msgid "Title Bar"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:71
+msgid "Title bar"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:73
+msgid "Custom title"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:74
+msgid "Subtitle"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:75
+msgid "Height"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:84
+msgid "Header & Footer"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:90
+msgid "Custom logo"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:97
+msgid "Accent color"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:98
+msgid "Page background color"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:99
+msgid "Content background image"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:109
+msgid "NexCode Light Settings"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:179
+msgid "Select image"
+msgstr ""
+
+#: core/classes/class-nexcode-metabox.php:180
+msgid "Remove"
+msgstr ""
+
+#: core/classes/class-nexcode-nav-walker.php:23
+msgid "Toggle submenu of %s"
+msgstr ""
+
+#: core/classes/class-nexcode-nav-walker.php:40
+msgid "Add a menu"
+msgstr ""

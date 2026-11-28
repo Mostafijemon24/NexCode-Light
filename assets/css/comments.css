@@ -1,0 +1,171 @@
+/*!
+ * NexCode Light – comments
+ */
+
+.v-comments {
+	margin-top: 64px;
+}
+
+.v-comments__title,
+.comment-reply-title {
+	margin-bottom: 1.2em;
+	font-size: 1.5rem;
+}
+
+.v-comments__list,
+.v-comments__list .children {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.v-comments__list .children {
+	margin-inline-start: clamp(16px, 5vw, 56px);
+}
+
+.comment-body {
+	position: relative;
+	margin-bottom: 28px;
+	padding-bottom: 28px;
+	border-bottom: 1px solid var(--v-border);
+}
+
+.comment-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 14px;
+	margin-bottom: 12px;
+}
+
+.comment-author {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.comment-author .avatar {
+	border-radius: 50%;
+}
+
+.comment-author .fn,
+.comment-author .fn a {
+	color: var(--v-heading);
+	font-style: normal;
+	font-weight: 700;
+}
+
+.comment-author .says {
+	display: none;
+}
+
+.comment-metadata,
+.comment-metadata a {
+	color: var(--v-muted);
+	font-size: .8438rem;
+}
+
+.comment-content p:last-child {
+	margin-bottom: 0;
+}
+
+.comment-awaiting-moderation {
+	display: block;
+	width: 100%;
+	color: var(--v-muted);
+	font-size: .875rem;
+	font-style: normal;
+}
+
+.reply {
+	margin-top: 12px;
+}
+
+.comment-reply-link {
+	font-size: .8438rem;
+	font-weight: 700;
+	letter-spacing: .05em;
+	text-transform: uppercase;
+}
+
+.comment-respond {
+	margin-top: 40px;
+}
+
+.comment-reply-title small {
+	margin-inline-start: 12px;
+	font-size: .875rem;
+	font-weight: 500;
+	letter-spacing: 0;
+}
+
+.v-cform {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 18px 20px;
+}
+
+.v-cform > * {
+	grid-column: 1 / -1;
+	margin: 0;
+}
+
+.v-cform .comment-form-author,
+.v-cform .comment-form-email,
+.v-cform .comment-form-url {
+	grid-column: auto;
+}
+
+.v-cform label {
+	display: block;
+}
+
+.comment-form-cookies-consent {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+}
+
+.comment-form-cookies-consent input {
+	margin-top: .4em;
+}
+
+.comment-form-cookies-consent label {
+	margin: 0;
+	color: var(--v-text);
+	font-weight: 400;
+}
+
+.comment-notes,
+.logged-in-as {
+	color: var(--v-muted);
+	font-size: .9063rem;
+}
+
+.v-cform--boxed {
+	padding: clamp(20px, 4vw, 36px);
+	border-radius: var(--v-radius);
+	background: var(--v-surface-alt);
+}
+
+.v-cform--minimal input:not([type="submit"]):not([type="checkbox"]),
+.v-cform--minimal textarea {
+	padding-inline: 0;
+	border-width: 0 0 1px;
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+}
+
+.v-comments__closed {
+	color: var(--v-muted);
+}
+
+.v-comments .navigation {
+	margin-bottom: 32px;
+}
+
+.v-comments .nav-links {
+	display: flex;
+	gap: 8px;
+}
