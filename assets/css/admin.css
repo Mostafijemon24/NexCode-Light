@@ -1,0 +1,49 @@
+/* NexCode Light – admin: meta box and the NexCode Light dashboard */
+.nexcode-mb { display: flex; gap: 0; margin: -6px -12px -12px; min-height: 260px; }
+.nexcode-mb__tabs { flex: none; width: 170px; margin: 0; padding: 8px 0; border-right: 1px solid #dcdcde; background: #f6f7f7; }
+.nexcode-mb__tabs li { margin: 0; }
+.nexcode-mb__tabs button { display: block; width: 100%; padding: 10px 16px; border: 0; border-left: 3px solid transparent; background: none; color: #50575e; font-size: 13px; text-align: left; cursor: pointer; }
+.nexcode-mb__tabs button:hover { color: #1d2327; }
+.nexcode-mb__tabs button.is-active { border-left-color: #e8532b; background: #fff; color: #1d2327; font-weight: 600; }
+.nexcode-mb__panel { display: none; flex: 1; padding: 12px 20px; }
+.nexcode-mb__panel.is-active { display: block; }
+.nexcode-mb__row { display: grid; grid-template-columns: 200px minmax(0, 420px); gap: 8px 16px; align-items: center; padding: 9px 0; border-bottom: 1px solid #f0f0f1; }
+.nexcode-mb__row:last-child { border-bottom: 0; }
+.nexcode-mb__row > label { font-weight: 600; }
+.nexcode-mb__control select, .nexcode-mb__control input[type="text"] { width: 100%; max-width: 100%; }
+.nexcode-mb__image { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.nexcode-mb__image img { max-width: 120px; max-height: 64px; border: 1px solid #dcdcde; border-radius: 4px; }
+@media (max-width: 782px) {
+	.nexcode-mb { display: block; }
+	.nexcode-mb__tabs { display: flex; flex-wrap: wrap; width: auto; border-right: 0; border-bottom: 1px solid #dcdcde; }
+	.nexcode-mb__tabs button { border-left: 0; border-bottom: 3px solid transparent; }
+	.nexcode-mb__tabs button.is-active { border-bottom-color: #e8532b; }
+	.nexcode-mb__row { grid-template-columns: 1fr; }
+}
+
+.nexcode-admin { max-width: 1180px; margin: 24px 20px 0 0; color: #1d2327; }
+.nexcode-admin__hero { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding: 32px 36px; border-radius: 14px; background: #14213d; color: #fff; }
+.nexcode-admin__hero h1 { margin: 0 0 6px; padding: 0; color: #fff; font-size: 26px; font-weight: 700; letter-spacing: -.02em; }
+.nexcode-admin__hero p { margin: 0; color: #c7cede; font-size: 14px; }
+.nexcode-admin__hero .button-primary { border-color: #e8532b; background: #e8532b; }
+.nexcode-admin__tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 22px 0 0; border-bottom: 1px solid #dcdcde; }
+.nexcode-admin__tabs a { padding: 10px 16px; border-bottom: 2px solid transparent; color: #50575e; font-weight: 600; text-decoration: none; }
+.nexcode-admin__tabs a.is-active { border-bottom-color: #e8532b; color: #1d2327; }
+.nexcode-admin__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; margin-top: 24px; }
+.nexcode-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid #dcdcde; border-radius: 12px; background: #fff; }
+.nexcode-card__body { flex: 1; padding: 20px 22px; }
+.nexcode-card__body h3 { margin: 0 0 6px; font-size: 15px; }
+.nexcode-card__body p { margin: 0; color: #646970; }
+.nexcode-card__foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 22px; border-top: 1px solid #f0f0f1; background: #fbfbfb; }
+.nexcode-card__thumb { display: flex; aspect-ratio: 16 / 10; flex-direction: column; justify-content: flex-end; gap: 8px; padding: 18px; }
+.nexcode-card__thumb i { display: block; height: 9px; border-radius: 5px; background: currentColor; opacity: .9; }
+.nexcode-card__thumb i:nth-child(1) { width: 62%; height: 15px; }
+.nexcode-card__thumb i:nth-child(2) { width: 84%; opacity: .45; }
+.nexcode-card__thumb i:nth-child(3) { width: 30%; height: 20px; margin-top: 4px; border-radius: 6px; }
+.nexcode-card__swatches { display: flex; gap: 5px; }
+.nexcode-card__swatches span { width: 16px; height: 16px; border: 1px solid rgba(0,0,0,.1); border-radius: 50%; }
+.nexcode-badge { display: inline-block; padding: 2px 9px; border-radius: 999px; background: #edfaef; color: #007017; font-size: 11px; font-weight: 600; }
+.nexcode-badge--off { background: #fcf0f1; color: #b32d2e; }
+.nexcode-notice { margin: 20px 0 0; padding: 14px 18px; border-left: 4px solid #e8532b; border-radius: 4px; background: #fff; box-shadow: 0 1px 1px rgba(0,0,0,.04); }
+.nexcode-import-options { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 18px 0 0; }
+.nexcode-card.is-busy { opacity: .6; pointer-events: none; }
