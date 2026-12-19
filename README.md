@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="NexCode Light — a featherweight, Elementor-first multipurpose WordPress theme" width="100%">
+  <img src=".github/assets/banner.jpg" alt="NexCode Light — a featherweight, Elementor-first multipurpose WordPress theme" width="100%">
 </p>
 
 <h1 align="center">NexCode Light</h1>
